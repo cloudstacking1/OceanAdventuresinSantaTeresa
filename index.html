@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ananda. Dive N' Flow — Scuba, Freediving, Snorkeling & Boat Tours in Santa Teresa</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    .brand { color:#0ea5e9; }
+    .brand-bg { background:#0ea5e9; }
+    .brand-bg-dark { background:#0369a1; }
+  </style>
+  <meta name="description" content="Ananda. Dive N' Flow — small‑group scuba diving, freediving, snorkeling, whale‑watching and private boat tours in Santa Teresa & Malpaís, Costa Rica. Safety‑first, personalized vibes." />
+  <meta name="keywords" content="Scuba Diving, Freediving, Snorkeling, Whale-watching, Santa Teresa, Malpaís, Costa Rica diving, boat tours" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ananda. Dive N' Flow — Ocean Adventures in Santa Teresa" />
+  <meta property="og:description" content="Small groups, pro instruction, and a friendly, relaxed vibe. Scuba, freediving, snorkeling & private boat tours." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ananda.cr/" />
+  <meta property="og:image" content="https://ananda.cr/favicon-32x32.png" />
+  <link rel="icon" href="https://ananda.cr/favicon-32x32.png"/>
+  <style>
+    /* Simple fade-in */
+    .animate-fade { animation: fade 0.8s ease-out both; }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px);} to { opacity:1; transform: translateY(0);} }
+  </style>
+  
+  <!-- JSON-LD: LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "Ananda. Dive N' Flow",
+    "image": "https://ananda.cr/favicon-32x32.png",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "CC Pochote, local #4",
+      "addressLocality": "Santa Teresa",
+      "addressRegion": "Puntarenas",
+      "postalCode": "60111",
+      "addressCountry": "CR"
+    },
+    "telephone": "+5067711994",
+    "email": "info@ananda.cr",
+    "url": "https://ananda.cr/",
+    "openingHours": "Mo-Su 09:00-16:00",
+    "sameAs": [
+      "https://www.instagram.com/ananda.dnf/",
+      "https://www.facebook.com/anandadivenflow/"
+    ],
+    "description": "Diving and ocean adventure center offering scuba diving, freediving, snorkeling, whale-watching, and private boat tours with a focus on small groups, personalized experiences, and safety."
+  }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <!-- Header -->
+  <header class="bg-white/90 backdrop-blur shadow-sm fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+      <span class="font-extrabold tracking-tight text-slate-900 text-xl">Ananda. <span class="brand">Dive N' Flow</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 font-semibold">
+        <a href="#about" class="hover:text-sky-600">About</a>
+        <a href="#activities" class="hover:text-sky-600">Activities</a>
+        <a href="#why" class="hover:text-sky-600">Why Us</a>
+        <a href="#faq" class="hover:text-sky-600">FAQ</a>
+        <a href="#contact" class="hover:text-sky-600">Contact</a>
+      </nav>
+      <div class="hidden md:flex items-center gap-3">
+        <a href="tel:+5067711994" class="brand-bg text-white font-bold py-2 px-4 rounded-full hover:brand-bg-dark transition">Call +5067711994</a>
+      </div>
+      <button class="md:hidden" id="menuBtn" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-slate-700"><path d="M3.75 5.25h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Z"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-100">
+      <nav class="px-4 py-3 grid gap-3 bg-white">
+        <a href="#about" class="py-2">About</a>
+        <a href="#activities" class="py-2">Activities</a>
+        <a href="#why" class="py-2">Why Us</a>
+        <a href="#faq" class="py-2">FAQ</a>
+        <a href="#contact" class="py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="pt-24 md:pt-28">
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-sky-900 via-sky-700 to-cyan-600"></div>
+      <div class="absolute inset-0 opacity-30" style="background-image: radial-gradient(circle at 20% 10%, rgba(255,255,255,.3) 0 20%, transparent 21%), radial-gradient(circle at 80% 60%, rgba(255,255,255,.25) 0 18%, transparent 19%);"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 text-center text-white">
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight animate-fade">Ocean Adventures in Santa Teresa</h1>
+        <p class="mt-4 text-lg md:text-xl max-w-3xl mx-auto opacity-95">Scuba diving, freediving, snorkeling, whale‑watching & private boat tours — small groups, safety‑first instruction, and a friendly, relaxed vibe.</p>
+        <div class="mt-8 flex items-center justify-center gap-4">
+          <a href="#activities" class="bg-white text-sky-700 font-bold py-3 px-6 rounded-full hover:bg-slate-100 transition">Explore Activities</a>
+          <a href="mailto:info@ananda.cr" class="brand-bg text-white font-bold py-3 px-6 rounded-full hover:brand-bg-dark transition">Email Us</a>
+        </div>
+        <div class="mt-6 text-sm opacity-90">Hours: 9:00 am – 4:00 pm</div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-10 brand">About Us</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div class="space-y-4 text-lg text-slate-600">
+            <p><strong>Ananda. Dive N’ Flow</strong> is a diving and ocean adventure center based in <strong>Santa Teresa, Costa Rica</strong>. We offer <em>scuba diving</em>, <em>freediving</em>, <em>snorkeling</em>, and <em>private boat tours</em> with a focus on <strong>small groups</strong>, <a href="#https://ananda.cr/" class="py-2"><strong>personalized experiences</strong></a>, and <strong>safety</strong>.</p>
+            <p>Our team blends professional instruction with a warm, relaxed atmosphere—helping you connect with the ocean and <a href="#https://www.google.com/maps?cid=2302468027370199359" class="py-2"><strong>explore</strong></a> the rich marine life around <strong>Santa Teresa</strong> and <strong>Malpaís</strong>.</p>
+            <ul class="list-disc list-inside">
+              <li>Small groups & personal attention</li>
+              <li>Safety‑first briefings & top‑notch gear</li>
+              <li>Friendly, knowledgeable crew</li>
+            </ul>
+          </div>
+          <div class="relative">
+            <div class="absolute -inset-2 rounded-2xl bg-sky-100 -z-10"></div>
+            <img src="https://ananda.cr/.netlify/images?url=_astro%2Fsnorkeling-by-holmboe.CXQaDoEy.jpg&w=750&h=501" class="rounded-2xl shadow-2xl w-full h-auto object-cover"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities / Services -->
+    <section id="activities" class="py-16 md:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">Activities & Tours</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card -->
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">Scuba Diving</h3>
+            <p class="text-slate-600">Guided reef dives for all levels. Clear briefings, small groups, and vibrant marine life sightings.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">Freediving</h3>
+            <p class="text-slate-600">Breath‑hold techniques, safety, and coached sessions designed to build confidence and comfort.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">Snorkeling</h3>
+            <p class="text-slate-600">Family‑friendly coastal snorkel trips—shallow reefs, colorful fish, and calm bays.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">Whale‑watching</h3>
+            <p class="text-slate-600">Seasonal boat tours to spot whales and dolphins around Santa Teresa & Malpaís.</p>
+          </div>
+        </div>
+        <div class="mt-10 text-center">
+          <a href="#contact" class="brand-bg text-white font-bold py-3 px-8 rounded-full hover:brand-bg-dark transition">Plan Your Trip</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">Why Choose Ananda?</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-slate-50 rounded-2xl p-6 shadow">
+            <h4 class="font-bold text-lg mb-2">Small Groups</h4>
+            <p class="text-slate-600">More time with your guide, more ocean time for you. We keep groups intimate for safety and comfort.</p>
+          </div>
+          <div class="bg-slate-50 rounded-2xl p-6 shadow">
+            <h4 class="font-bold text-lg mb-2">Safety‑First</h4>
+            <p class="text-slate-600">Clear briefings, quality gear, and experienced crew—so you can fully enjoy the water.</p>
+          </div>
+          <div class="bg-slate-50 rounded-2xl p-6 shadow">
+            <h4 class="font-bold text-lg mb-2">Personal Vibe</h4>
+            <p class="text-slate-600">Friendly, relaxed atmosphere with tailored tips whether you’re a beginner or seasoned diver.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16 md:py-24 bg-slate-50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-10 brand">Frequently Asked Questions</h2>
+        <div class="space-y-4">
+          <!-- Item -->
+          <div class="bg-white rounded-xl shadow overflow-hidden">
+            <button class="w-full flex justify-between items-center px-6 py-4 text-left text-lg font-semibold text-slate-700 hover:bg-slate-50 focus:outline-none faq-toggle">
+              <span>Do you take beginners?</span>
+              <svg class="w-6 h-6 transform transition-transform duration-300 brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-content px-6 pb-4 hidden text-slate-600">Yes—most trips are beginner‑friendly. We brief you on safety and skills before getting in the water.</div>
+          </div>
+          <div class="bg-white rounded-xl shadow overflow-hidden">
+            <button class="w-full flex justify-between items-center px-6 py-4 text-left text-lg font-semibold text-slate-700 hover:bg-slate-50 focus:outline-none faq-toggle">
+              <span>What should I bring?</span>
+              <svg class="w-6 h-6 transform transition-transform duration-300 brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-content px-6 pb-4 hidden text-slate-600">Swimwear, towel, reef‑safe sunscreen, and water. We provide the technical gear for the activity you book.</div>
+          </div>
+          <div class="bg-white rounded-xl shadow overflow-hidden">
+            <button class="w-full flex justify-between items-center px-6 py-4 text-left text-lg font-semibold text-slate-700 hover:bg-slate-50 focus:outline-none faq-toggle">
+              <span>When is whale‑watching season?</span>
+              <svg class="w-6 h-6 transform transition-transform duration-300 brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-content px-6 pb-4 hidden text-slate-600">It’s seasonal—contact us for current sightings and the best dates during your visit.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact + Map -->
+    <section id="contact" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">Contact Us</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-start">
+          <div>
+            <p class="text-lg text-slate-700 mb-4"><strong>Business Name:</strong> Ananda. Dive N' Flow</p>
+            <ul class="text-slate-700 text-lg space-y-2 mb-6">
+              <li><strong>Address:</strong> CC Pochote, local #4, Santa Teresa, Puntarenas, Costa Rica, 60111</li>
+              <li><strong>Phone:</strong> <a href="tel:+5067711994" class="text-sky-600 hover:underline">+5067711994</a></li>
+              <li><strong>Email:</strong> <a href="mailto:info@ananda.cr" class="text-sky-600 hover:underline">info@ananda.cr</a></li>
+              <li><strong>Website:</strong> <a href="https://ananda.cr/" class="text-sky-600 hover:underline" target="_blank" rel="noopener">https://ananda.cr/</a></li>
+              <li><strong>Hours:</strong> 9 am – 4 pm</li>
+            </ul>
+            <div class="flex items-center gap-3">
+              <a href="https://www.instagram.com/ananda.dnf/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-slate-200 hover:bg-slate-50"><span>Instagram</span></a>
+              <a href="https://www.facebook.com/anandadivenflow/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-slate-200 hover:bg-slate-50"><span>Facebook</span></a>
+            </div>
+          </div>
+          <div>
+            <div class="rounded-2xl shadow overflow-hidden">
+              <!-- Provided Google Map iframe -->
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3600.6111325843744!2d-85.1608521!3d9.635948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f9f6faac691046d%3A0x1ff40278ce18593f!2sAnanda.%20Dive%20N&#39;%20Flow!5e1!3m2!1sen!2s!4v1756275530540!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Searches / Keywords -->
+    <section class="py-16 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h3 class="text-2xl font-bold text-center mb-6 brand">Related Searches</h3>
+        <ul class="flex flex-wrap justify-center gap-2 text-slate-700">
+          <li class="px-3 py-1 rounded-full bg-white shadow">Scuba Diving</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">Freediving</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">Snorkeling</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">Whale‑watching</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">Santa Teresa</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">Malpaís</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+      <p>&copy; <span id="year"></span> Ananda. Dive N' Flow — All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- FAQ Script & Mobile Menu -->
+  <script>
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('svg');
+        content.classList.toggle('hidden');
+        icon.classList.toggle('rotate-180');
+      });
+    });
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn) menuBtn.addEventListener('click', ()=> mobileMenu.classList.toggle('hidden'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
